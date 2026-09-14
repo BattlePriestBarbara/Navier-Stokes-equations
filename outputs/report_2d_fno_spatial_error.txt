@@ -1,0 +1,37 @@
+==============================================================================
+2D FNO - spatial error analysis report
+==============================================================================
+Model checkpoint     : D:\Navir-Stokes\outputs\model_2d_fno.pt
+Truncation K         : 12
+
+Sample 20 (single vortex)
+------------------------------------------------------------------------------
+  relative L2          : 0.5416
+  corr(|err|, |grad|)  : 0.0516 (p = 9.62e-04)
+  error in strong-grad regions : 0.515 (strong-gradient area fraction = 0.500)
+  gt  std / min / max : 0.9237 / -4.026 / 3.249
+  pred std / min / max: 0.8771 / -3.440 / 2.764
+
+Sample 7 (merging vortices)
+------------------------------------------------------------------------------
+  relative L2          : 0.5294
+  corr(|err|, |grad|)  : 0.0190 (p = 2.23e-01)
+  error in strong-grad regions : 0.509 (strong-gradient area fraction = 0.500)
+  gt  std / min / max : 0.9184 / -2.582 / 2.848
+  pred std / min / max: 0.8274 / -2.230 / 2.667
+
+Sample 30 (shear layer)
+------------------------------------------------------------------------------
+  relative L2          : 0.5602
+  corr(|err|, |grad|)  : 0.0520 (p = 8.78e-04)
+  error in strong-grad regions : 0.511 (strong-gradient area fraction = 0.500)
+  gt  std / min / max : 0.8726 / -2.981 / 3.360
+  pred std / min / max: 0.8073 / -2.852 / 3.037
+
+Interpretation: a positive correlation between the absolute
+error and the gradient magnitude of the truth field indicates
+that the error concentrates near vortex edges / strong shear
+regions where the vorticity varies most rapidly.
+
+Elapsed time            : 4.499 s
+==============================================================================

@@ -1,0 +1,44 @@
+{
+  "global_seed": 42,
+  "device": "cpu",
+  "parameters": {
+    "grid_size": 128.0,
+    "domain_length": 6.283185307179586,
+    "batch_size": 4.0,
+    "alpha": 2.5,
+    "tau": 7.0,
+    "cutoff_fraction": 0.75,
+    "std_target": 1.0,
+    "n_bootstrap": 200.0,
+    "block_size": 16.0,
+    "outdir": "D:\\Navir-Stokes\\outputs"
+  },
+  "fields": {
+    "shape": [
+      4,
+      128,
+      128
+    ],
+    "mean": -0.0005984194576740265,
+    "std": 0.9941290616989136,
+    "min": -3.7619643211364746,
+    "max": 4.61473274230957
+  },
+  "velocity": {
+    "max_abs_ux": 28.660417556762695,
+    "max_abs_uy": 30.958850860595703,
+    "max_divergence_per_sample": [
+      0.00018782919505611062,
+      0.00015973990957718343,
+      0.0001572216860949993,
+      0.00017468436271883547
+    ]
+  },
+  "spectrum": {
+    "k_min": 2.1213203072547913,
+    "k_max": 47.37615352869034,
+    "mean_spectrum_first_bin": 122.9374003186822,
+    "mean_spectrum_last_bin": 0.009044441637848052
+  },
+  "elapsed_seconds": 1.765
+}

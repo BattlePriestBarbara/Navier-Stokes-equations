@@ -1,0 +1,24 @@
+==============================================================================
+2D FNO - training and evaluation report
+==============================================================================
+Device                  : cpu
+Global random seed      : 42
+Truncation wavenumber K : 12
+Width / layers          : 24 / 4
+Trainable parameters    : 669329
+Grid size N             : 64
+Epochs / batch / lr     : 50 / 20 / 0.001
+
+1. Training (Relative L2 loss, Adam optimizer)
+------------------------------------------------------------------------------
+  final train rel L2    : 0.298534
+  final val rel L2      : 0.517114
+
+2. Test-set evaluation (physical units)
+------------------------------------------------------------------------------
+  mean relative L2      : 0.518267 +/- 0.014394 (95% CI)
+  spectrum rel. L2      : 0.143406
+  PDF L1 distance       : 0.145954
+
+Elapsed time            : 166.189 s
+==============================================================================

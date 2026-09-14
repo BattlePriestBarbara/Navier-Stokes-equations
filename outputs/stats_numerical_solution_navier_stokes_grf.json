@@ -1,0 +1,51 @@
+{
+  "global_seed": 42,
+  "device": "cpu",
+  "parameters": {
+    "N": 128.0,
+    "domain_length": 6.283185307179586,
+    "nu": 0.001,
+    "T": 5.0,
+    "cfl": 0.5,
+    "snapshot_step": 10.0,
+    "grf_data": "D:\\Navir-Stokes\\outputs\\data_navier_stokes_gaussian_random_fields_samples.pt",
+    "outdir": "D:\\Navir-Stokes\\outputs"
+  },
+  "initial_grf": {
+    "shape": [
+      4,
+      128,
+      128
+    ],
+    "std": 0.9941290616989136,
+    "min": -3.7619643211364746,
+    "max": 4.61473274230957
+  },
+  "batch": {
+    "n_fields": 4,
+    "e_final_over_e0": [
+      0.9090856928078179,
+      0.8987368248550774,
+      0.9444757371308984,
+      0.9343890970522263
+    ],
+    "z_final_over_z0": [
+      0.5768901425509988,
+      0.5825174577069417,
+      0.5978851544319864,
+      0.570540896322365
+    ],
+    "e_final_over_e0_mean": 0.921671837961505,
+    "e_final_over_e0_ci": 0.03395652277387421,
+    "z_final_over_z0_mean": 0.581958412753073,
+    "z_final_over_z0_ci": 0.018602586839845274
+  },
+  "detailed_run": {
+    "n_steps": 133,
+    "t_end": 5.0,
+    "dt": 0.02785722970079796,
+    "e_final_over_e0": 0.9090856928078179,
+    "z_final_over_z0": 0.5768901425509988
+  },
+  "elapsed_seconds": 6.914
+}

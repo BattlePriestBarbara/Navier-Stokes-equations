@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Navier-Stokes Gaussian Random Fields"
+abstract: "A reproducible, PyTorch-based initial-condition generator for 2D incompressible Navier-Stokes simulations and Fourier Neural Operator (FNO) benchmarks, featuring Fourier-domain GRF sampling, divergence-free velocity fields, and statistical inference with confidence intervals."
+authors:
+  - family-names: "Yu"
+    given-names: "Xinhang"
+version: "0.1.0"
+date-released: 2026-09-14
+license: MIT
+keywords:
+  - "navier-stokes"
+  - "gaussian random fields"
+  - "fourier neural operator"
+  - "pseudo-spectral method"
+  - "computational fluid dynamics"
+  - "scientific machine learning"
+  - "uncertainty quantification"
+type: software
+url: "https://github.com/BattlePriestBarbara/Navier-Stokes-equations"

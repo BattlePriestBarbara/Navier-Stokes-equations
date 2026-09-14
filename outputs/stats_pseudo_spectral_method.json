@@ -1,0 +1,77 @@
+{
+  "global_seed": 42,
+  "device": "cpu",
+  "parameters": {
+    "grid_size": 64.0,
+    "domain_length": 6.283185307179586,
+    "nu": 0.01,
+    "cfl": 0.5,
+    "tg_grids": "32,64,128",
+    "nu_tg": 0.05,
+    "t_tg": 2.0,
+    "t_inv": 3.0,
+    "t_visc": 3.0,
+    "t_dealias": 2.0,
+    "snapshot_step": 10.0,
+    "alpha": 2.5,
+    "tau": 7.0,
+    "cutoff_fraction": 0.75,
+    "std_target": 1.0,
+    "outdir": "D:\\Navir-Stokes\\outputs"
+  },
+  "taylor_green": {
+    "32": {
+      "t_end": 2.0,
+      "n_steps": 19,
+      "dt_final": 0.10182193598030231,
+      "max_err": 2.384185791015625e-07,
+      "rel_l2": 7.831375370415117e-08,
+      "mean_abs_err": 4.3808519478716335e-08,
+      "ci_lo": 3.918623292520351e-08,
+      "ci_hi": 4.803067810144057e-08,
+      "nu": 0.05
+    },
+    "64": {
+      "t_end": 2.0,
+      "n_steps": 74,
+      "dt_final": 0.01438574218749844,
+      "max_err": 4.76837158203125e-07,
+      "rel_l2": 2.1937862015874998e-07,
+      "mean_abs_err": 1.3632438822241966e-07,
+      "ci_lo": 1.1529093768558596e-07,
+      "ci_hi": 1.570578547216428e-07,
+      "nu": 0.05
+    },
+    "128": {
+      "t_end": 2.0,
+      "n_steps": 295,
+      "dt_final": 0.0007856445312461879,
+      "max_err": 7.152557373046875e-07,
+      "rel_l2": 2.901316236147977e-07,
+      "mean_abs_err": 1.86406609259393e-07,
+      "ci_lo": 1.584565012535677e-07,
+      "ci_hi": 2.1322918541955005e-07,
+      "nu": 0.05
+    }
+  },
+  "grid_convergence_order": 1.0445848244947824,
+  "grid_convergence_grf": {
+    "32": 0.007307460369146824,
+    "64": 1.3739131927264775e-05,
+    "128": 0.0
+  },
+  "grid_convergence_order_grf": -9.054935435646659,
+  "inviscid": {
+    "n_steps": 45,
+    "t_end": 3.0,
+    "max_energy_drift": 0.00030772270464596296,
+    "max_enstrophy_drift": 0.035245970364416346
+  },
+  "dealiasing": {
+    "t_end_on": 2.0,
+    "t_end_off": 2.0,
+    "max_energy_drift_on": 9.460339559352882e-05,
+    "max_energy_drift_off": 0.0008172928244007949
+  },
+  "elapsed_seconds": 5.583
+}

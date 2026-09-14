@@ -1,0 +1,39 @@
+{
+  "global_seed": 42,
+  "device": "cpu",
+  "parameters": {
+    "modes": 12.0,
+    "width": 24.0,
+    "n_layers": 4.0,
+    "epochs": 50.0,
+    "batch_size": 20.0,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "domain_length": 6.283185307179586,
+    "data": "D:\\Navir-Stokes\\outputs\\data_2d_fno_ground_truth.pt",
+    "outdir": "D:\\Navir-Stokes\\outputs"
+  },
+  "model_parameters": 669329,
+  "train": {
+    "final_train_loss": 0.2985337316989899,
+    "final_val_loss": 0.5171142816543579
+  },
+  "test": {
+    "mean_relative_l2": 0.5182672142982483,
+    "relative_l2_ci": 0.014393808038958159,
+    "spectrum_relative_l2": 0.1434057046045014,
+    "pdf_l1_distance": 0.14595401932916
+  },
+  "data_generator": {
+    "N": 64,
+    "domain_length": 6.283185307179586,
+    "nu": 0.001,
+    "T": 1.5,
+    "cfl": 0.5,
+    "n_train": 200,
+    "n_val": 30,
+    "n_test": 30,
+    "outdir": "D:\\Navir-Stokes\\outputs"
+  },
+  "elapsed_seconds": 166.189
+}

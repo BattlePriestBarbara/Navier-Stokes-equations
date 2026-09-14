@@ -1,0 +1,43 @@
+==============================================================================
+Pseudo-spectral method - 2D incompressible Navier-Stokes report
+==============================================================================
+Device                  : cpu
+Global random seed      : 42
+Grid size N (GRF runs)  : 64
+Domain length L         : 6.2832
+CFL number              : 0.5
+Taylor-Green grids      : [32, 64, 128] (nu = 0.05, T = 2.0)
+Viscosity (GRF run)     : 0.01
+
+1. Taylor-Green vortex decay vs analytic w(t) = 2 cos(x) cos(y) exp(-2 nu t)
+------------------------------------------------------------------------------
+     N   steps         dt      max err       rel L2   mean |err|          95% CI [lo, hi]
+    32      19    0.10182    2.384e-07    7.831e-08    4.381e-08 [3.919e-08, 4.803e-08]
+    64      74    0.01439    4.768e-07    2.194e-07    1.363e-07 [1.153e-07, 1.571e-07]
+   128     295    0.00079    7.153e-07    2.901e-07    1.864e-07 [1.585e-07, 2.132e-07]
+
+Empirical convergence order (mean |error| vs N): 1.04
+
+1b. Spectral grid convergence on a smooth GRF initial condition
+    (relative L2 error vs the finest-grid reference, nu = 0.01, T = 2)
+------------------------------------------------------------------------------
+  N =   32:  rel_l2 = 7.307e-03
+  N =   64:  rel_l2 = 1.374e-05
+  N =  128:  rel_l2 = 0.000e+00
+
+Empirical spectral convergence order (GRF): -9.05
+
+2. Inviscid invariants (GRF initial condition, nu = 0)
+------------------------------------------------------------------------------
+Number of steps          : 45
+Final time               : 3.000
+Max |E(t)/E(0) - 1|      : 3.077e-04
+Max |Z(t)/Z(0) - 1|      : 3.525e-02
+
+3. Dealiasing study (3/2 rule, GRF, inviscid)
+------------------------------------------------------------------------------
+Max |E drift| with dealias    : 9.460e-05
+Max |E drift| without dealias : 8.173e-04
+
+Elapsed time                : 5.583 s
+==============================================================================

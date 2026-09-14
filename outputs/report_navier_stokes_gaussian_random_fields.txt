@@ -1,0 +1,26 @@
+============================================================================
+Navier Stokes Gaussian Random Fields - GRF generation report
+============================================================================
+Device                  : cpu
+Global random seed      : 42
+Grid size N             : 128
+Domain length L         : 6.2832
+alpha (smoothness)      : 2.5
+tau (scale)             : 7.0
+Circular cutoff K       : 48.0000
+Target std              : 1.0
+Batch size              : 4
+
+Field shape             : (4, 128, 128)
+Field mean / std        : -5.984195e-04 / 9.941291e-01
+Field min / max         : -3.761964e+00 / 4.614733e+00
+
+Max |div u| per sample  : ['1.878e-04', '1.597e-04', '1.572e-04', '1.747e-04']
+  (spectral curl of the streamfunction -> divergence-free up to machine precision)
+
+95% CI (t-interval)      , k = 2.121 : [4.389551e+01, 2.019793e+02]
+95% CI (t-interval)      , k = 47.376 : [8.363208e-03, 9.725675e-03]
+95% CI (block bootstrap) , k = 2.121 : [2.826860e+01, 1.135067e+02]
+95% CI (block bootstrap) , k = 47.376 : [5.922622e-02, 9.948723e-02]
+Elapsed time            : 1.765 s
+============================================================================

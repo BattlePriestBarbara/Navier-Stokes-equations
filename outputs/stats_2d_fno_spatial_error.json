@@ -1,0 +1,88 @@
+{
+  "global_seed": 42,
+  "device": "cpu",
+  "truncation_K": 12,
+  "selected_samples": {
+    "single": {
+      "idx": 19,
+      "n_extrema": 20,
+      "low_k_frac": 0.36049968004226685
+    },
+    "merging": {
+      "idx": 6,
+      "n_extrema": 44,
+      "low_k_frac": 0.3558266758918762
+    },
+    "shear": {
+      "idx": 29,
+      "n_extrema": 24,
+      "max_gradient": 26.2402286529541
+    }
+  },
+  "results": [
+    {
+      "tag": "single vortex",
+      "sample_index": 19,
+      "rel_l2": 0.5416262149810791,
+      "correlation": {
+        "pearson_r": 0.05156495788509744,
+        "p_value": 0.0009622203553586313,
+        "error_fraction_in_strong_gradient": 0.5153584480285645,
+        "strong_gradient_fraction": 0.5
+      },
+      "ground_truth_stats": {
+        "min": -4.02592658996582,
+        "max": 3.248995304107666,
+        "std": 0.923681914806366
+      },
+      "prediction_stats": {
+        "min": -3.4396135807037354,
+        "max": 2.763871192932129,
+        "std": 0.8771362900733948
+      }
+    },
+    {
+      "tag": "merging vortices",
+      "sample_index": 6,
+      "rel_l2": 0.5293988585472107,
+      "correlation": {
+        "pearson_r": 0.019048186232934795,
+        "p_value": 0.2229116064879769,
+        "error_fraction_in_strong_gradient": 0.5093319416046143,
+        "strong_gradient_fraction": 0.5
+      },
+      "ground_truth_stats": {
+        "min": -2.581963539123535,
+        "max": 2.8475775718688965,
+        "std": 0.9184127449989319
+      },
+      "prediction_stats": {
+        "min": -2.230252981185913,
+        "max": 2.6665682792663574,
+        "std": 0.8273952007293701
+      }
+    },
+    {
+      "tag": "shear layer",
+      "sample_index": 29,
+      "rel_l2": 0.5601742267608643,
+      "correlation": {
+        "pearson_r": 0.05196240041909121,
+        "p_value": 0.0008784117508082989,
+        "error_fraction_in_strong_gradient": 0.5111258029937744,
+        "strong_gradient_fraction": 0.5
+      },
+      "ground_truth_stats": {
+        "min": -2.980813503265381,
+        "max": 3.3600564002990723,
+        "std": 0.8726209402084351
+      },
+      "prediction_stats": {
+        "min": -2.8518543243408203,
+        "max": 3.0370349884033203,
+        "std": 0.8072909712791443
+      }
+    }
+  ],
+  "elapsed_seconds": 4.499
+}

@@ -1,0 +1,35 @@
+==============================================================================
+Numerical Solution of Navier-Stokes from Gaussian Random Field data
+==============================================================================
+Device                  : cpu
+Global random seed      : 42
+Grid size N             : 128
+Domain length L         : 6.2832
+Viscosity nu            : 0.001
+Final time T            : 5.0
+Number of GRF fields    : 4
+
+1. Initial conditions (Gaussian Random Field data)
+------------------------------------------------------------------------------
+  shape                  : (4, 128, 128)
+  std / min / max        : 0.9941 / -3.762 / 4.615
+
+2. Numerical solution (dealiased pseudo-spectral, RK4, CFL-adaptive dt)
+------------------------------------------------------------------------------
+  steps / dt / t_end     : 133 / 0.02786 / 5.000
+  E(T)/E(0) (field 1)    : 0.909086
+  Z(T)/Z(0) (field 1)    : 0.576890
+
+3. Batch statistics over all GRF initial fields (95% t-interval CI)
+------------------------------------------------------------------------------
+ field      E(T)/E(0)      Z(T)/Z(0)   steps
+     1       0.909086       0.576890     133
+     2       0.898737       0.582517     139
+     3       0.944476       0.597885     192
+     4       0.934389       0.570541     161
+
+  mean E(T)/E(0)         : 0.921672 ± 0.033957 (95% CI)
+  mean Z(T)/Z(0)         : 0.581958 ± 0.018603 (95% CI)
+
+Elapsed time            : 6.914 s
+==============================================================================
